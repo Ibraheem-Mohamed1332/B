@@ -1,0 +1,29 @@
+.text-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+/* Fully custom slim scrollbar without arrows */
+.scrollbar-custom::-webkit-scrollbar {
+  width: 3px;
+  height: 118px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb {
+  background-color: #848E9C;
+  border-radius: 32px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-custom::-webkit-scrollbar-button {
+  height: 0;
+  display: none;
+}

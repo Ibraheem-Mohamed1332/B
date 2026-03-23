@@ -1,0 +1,17 @@
+:root {
+  --font-family-base: "IBM Plex Sans", sans-serif;
+
+  --headline-1: 3rem;
+  --headline-2: 2.5rem;
+  --headline-3: 2rem;
+  --headline-4: 1.5rem;
+  --headline-5: 1rem;
+  --headline-6: 0.875rem;
+  --headline-7: 0.75rem;
+
+  --font-regular: 400;
+  --font-bold: 700;
+}
+
+
+.bold {font-weight: var(--font-bold);}

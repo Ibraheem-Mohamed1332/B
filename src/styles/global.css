@@ -1,0 +1,28 @@
+/* global.css */
+
+@import './variables.css';
+@import './typography.css';
+@import './helpers.css';
+@import '@csstools/normalize.css'; 
+
+/* Tailwind base styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family-base);
+  background-color: var(--color-base-main);
+  color: var(--color-base-secondary);
+}
